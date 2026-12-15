@@ -17,9 +17,9 @@ A machine learning project that detects fraudulent credit card transactions usin
 
 ### Setup the data
 Download `creditcard.csv` from the Kaggle link is here:
-https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
 ```
-data/creditcard.csv
+[data/creditcard.csv](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 ```
 
 ## 📁 Project Structure
