@@ -16,8 +16,8 @@ A machine learning project that detects fraudulent credit card transactions usin
 - **After removing 1,081 duplicate rows:** 283,726 transactions, of which 473 are fraud
 
 ### Setup the data
-Download `creditcard.csv` from the Kaggle link and place it here:
-
+Download `creditcard.csv` from the Kaggle link is here:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 ```
 data/creditcard.csv
 ```
