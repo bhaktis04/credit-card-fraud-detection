@@ -108,10 +108,4 @@ The notebook reads the data from `data/creditcard.csv`. If you run it in Google 
 
 Python · pandas · NumPy · scikit-learn · imbalanced-learn · Jupyter Notebook
 
-## 👤 Author
 
-**bhaktis04** – [GitHub](https://github.com/bhaktis04)
-
-## 📄 License
-
-Released under the MIT License (see `LICENSE`). The dataset is provided by the ULB Machine Learning Group under the [Database Contents License (DbCL) v1.0](https://opendatacommons.org/licenses/dbcl/1-0/).
